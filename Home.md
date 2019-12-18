@@ -22,3 +22,4 @@ This is a log of our progress to create Acebook:
 * Create model and view showing newest post first
 
 ## Day 5
+* Client demo
