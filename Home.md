@@ -24,4 +24,9 @@ This is a log of our progress to create Acebook:
 ## Day 5
 * Client demo
 * Add feature to show username on posts
-* Add feature for user to edit and delete posts
+* Add feature for user to delete posts
+
+## Day 6
+* Add feature for user to edit posts
+* Git merge
+* Bootstrap and CSS styling
